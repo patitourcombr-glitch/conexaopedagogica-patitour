@@ -1,0 +1,22 @@
+
+{
+  "name": "Conexão Pedagógica",
+  "short_name": "Conexão",
+  "description": "Série de encontros para professores e coordenadores.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#649e59",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/JRTFpj6L/patitour-2026-01-26-T085228-894.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/JRTFpj6L/patitour-2026-01-26-T085228-894.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
